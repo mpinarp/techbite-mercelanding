@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBite | Precisión Técnica. Rigor Editorial.</title>
+  <style>
+    :root {
+      --bg-grafito: #121214;
+      --bg-card: #1b1b1f;
+      --borde: #27272a;
+      --cobre: #c86d44;
+      --texto: #f4f4f6;
+      --gris: #a1a1aa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-grafito);
+      color: var(--texto);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Cabecera */
+    header {
+      border-bottom: 1px solid var(--borde);
+      padding: 20px 0;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header img { height: 42px; width: auto; }
+
+    .badge {
+      font-family: "Consolas", monospace;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: var(--cobre);
+      border: 1px solid var(--cobre);
+      padding: 5px 12px;
+      border-radius: 3px;
+      text-transform: uppercase;
+    }
+
+    /* Banner */
+    .banner {
+      margin: 32px 0 40px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--borde);
+    }
+
+    .banner img { width: 100%; height: auto; display: block; }
+
+    /* Caja general oscura */
+    .card-section {
+      background-color: var(--bg-card);
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      padding: 36px 24px;
+      margin-bottom: 36px;
+    }
+
+    .section-title {
+      font-family: "Consolas", monospace;
+      color: var(--cobre);
+      font-size: 1.05rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      color: var(--gris);
+      text-align: center;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    /* Vídeo */
+    .video-box {
+      max-width: 800px;
+      margin: 0 auto;
+      aspect-ratio: 16 / 9;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid #323238;
+    }
+
+    .video-box iframe { width: 100%; height: 100%; border: 0; }
+
+    /* Noticias */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .news-item {
+      background-color: var(--bg-grafito);
+      border: 1px solid var(--borde);
+      border-radius: 4px;
+      padding: 18px;
+    }
+
+    .news-tag {
+      font-family: "Consolas", monospace;
+      font-size: 0.75rem;
+      color: var(--cobre);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .news-item h3 {
+      font-size: 1rem;
+      margin: 8px 0;
+      font-weight: 600;
+    }
+
+    .news-item p {
+      font-size: 0.85rem;
+      color: var(--gris);
+    }
+
+    /* Newsletter */
+    .newsletter {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 28px 32px;
+    }
+
+    .newsletter-text h2 {
+      font-family: "Consolas", monospace;
+      color: var(--cobre);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .newsletter-text p { color: var(--gris); font-size: 0.9rem; }
+
+    .newsletter-form { display: flex; gap: 10px; }
+
+    .newsletter-form input {
+      background: var(--bg-grafito);
+      border: 1px solid var(--borde);
+      color: var(--texto);
+      padding: 10px 14px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      min-width: 220px;
+    }
+
+    .newsletter-form button {
+      background: transparent;
+      border: 1px solid var(--cobre);
+      color: var(--cobre);
+      font-family: "Consolas", monospace;
+      letter-spacing: 1.5px;
+      padding: 10px 18px;
+      border-radius: 4px;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    .newsletter-form button:hover {
+      background: var(--cobre);
+      color: var(--bg-grafito);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid var(--borde);
+      font-family: "Consolas", monospace;
+      font-size: 0.8rem;
+      color: var(--gris);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <!-- Cambia el nombre del archivo por el de tu logo -->
+      <img src="logotipo.png" alt="TechBite">
+      <span class="badge">Próxima Primavera</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="banner">
+      <!-- Cambia el nombre del archivo por el de tu banner -->
+      <img src="banner.png" alt="TechBite Banner">
+    </section>
+
+    <section class="card-section">
+      <h1 class="section-title">Precisión Técnica. Rigor Editorial.</h1>
+      <p class="section-sub">La nueva referencia en actualidad tecnológica y análisis especializado llega esta primavera.</p>
+      <div class="video-box">
+        <iframe 
+          src="https://www.youtube.com/embed/Bs_1DXOhgt8?autoplay=1&mute=1&loop=1&playlist=Bs_1DXOhgt8&rel=0" 
+          title="Spot Promocional TechBite"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="card-section">
+      <h2 class="section-title">Avance Editorial // Próximas Coberturas</h2>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-tag">Hardware</span>
+          <h3>Arquitectura de silicio de nueva generación</h3>
+          <p>Análisis técnico sobre eficiencia energética y materiales conductores en los nuevos procesadores.</p>
+        </article>
+        <article class="news-item">
+          <span class="news-tag">Criterio Editorial</span>
+          <h3>Cómo filtramos el ruido en la industria tech</h3>
+          <p>Nuestra metodología periodística para contrastar lanzamientos, benchmarks y tendencias reales.</p>
+        </article>
+        <article class="news-item">
+          <span class="news-tag">Actualidad</span>
+          <h3>Infraestructura digital y redes de alta velocidad</h3>
+          <p>El impacto real de los centros de datos modernos en el ecosistema tecnológico europeo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card-section newsletter">
+      <div class="newsletter-text">
+        <h2>Suscríbete al boletín</h2>
+        <p>Recibe el resumen semanal con los análisis más relevantes directamente en tu correo.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Suscripción registrada en TechBite.');">
+        <input type="email" placeholder="tu@correo.com" required>
+        <button type="submit">Suscribirme</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    TECHBITE // ACTUALIDAD TECNOLÓGICA & ANÁLISIS RIGUROSO
+  </footer>
+
+</body>
+</html>
